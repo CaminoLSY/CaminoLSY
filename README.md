@@ -1,8 +1,8 @@
 # Shiyuan LU  （路世源）
 
-Empirical ML and quantitative decision research: language model memory and inference diagnostics, selective evaluation under censoring and budget constraints, and quantitative sequential decision-making.
 
-## Research Repositories
+
+## Repositories
 
 | Repository | Focus | Current Contents |
 |---|---|---|
